@@ -4,16 +4,16 @@
 
 **Domain:** Supporting relationships through nostalgia and reminiscence
 
-**Concept:** *Launch Sequence* is a group time-capsule ritual for a circle of friends at the end of something shared — a course, a season, a job. Sitting together, each person uses their phone to write short fill-in-the-blank memories about the others, while a shared "Mission Control" screen fuels a rocket as each person submits. When everyone is done, the capsule launches and each person is given part of the key. Years later, the group has to come back together to unlock it.
+**Concept:** *Launch Sequence* is a group time-capsule ritual for a circle of friends at the end of something shared — a course, a season, a job. Each person uses their own phone to write short prompted memories **about the others**, and the crew's rocket fills as memories go in. There is no host and no leader. When everyone is ready the capsule seals and launches, time jumps forward, and the crew has to come back together to open it.
 
 ## Start here
 
 | | |
 | --- | --- |
-| **Latest stand-up** | Week 9 Stand-up|Week-9-Stand-up |
-| **Prototype** | [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src) · no login needed — join with the code shown on Mission Control |
-| **Testing so far** | Prototypes and Evaluation|Prototypes-and-Evaluation |
-| **Task tracking** | [GitHub Project board](PASTE-PROJECT-BOARD-LINK) |
+| **Latest stand-up** | [[Week 9 Stand-up\|Week-9-Stand-up]] |
+| **Prototype** | [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src) · no login — one person starts a crew and shares the code, link or QR |
+| **Testing so far** | [[Prototypes and Evaluation\|Prototypes-and-Evaluation]] |
+| **Task tracking** | [GitHub Project board](https://github.com/batinion/DECO_3500/projects) |
 | **Poster & pitch** | *Added Week 12* |
 
 ## The team
