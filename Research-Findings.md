@@ -1,18 +1,45 @@
 # Research Findings
 
-What we have learned about our users and domain, and where it came from. Findings are synthesised, not transcribed — raw notes stay de-identified in [`docs/research/`](https://github.com/batinion/DECO_3500/tree/main/docs/research).
+What we have learned about our users and domain, and where it came from. Findings are synthesised rather than transcribed; raw notes stay de-identified in our research spreadsheet.
 
 ---
 
-## Primary research
+## Primary research — 10 semi-structured interviews
 
-### Semi-structured interviews (proposal stage)
+Four of us interviewed separately, which gave us a spread of ages and cultural backgrounds rather than one interviewer's network.
 
-| | |
+| Interviewer | Participants |
 | --- | --- |
-| **Participants** | 3 — aged 60+, late 20s, early 20s |
-| **Method** | Semi-structured interviews on how people keep, share and revisit memories |
-| **Conducted by** | TO FILL |
+| Shirish | P1 — Australian, 60+ · P2 — Indian, late 20s · P3 — Indian, early 20s · P4 — Australian, 50 · P5 — American, 34 |
+| Dong | P1, P2 |
+| Vim | Three participants |
+
+**Method.** Semi-structured interviews against 14 areas we defined up front: reflection habits, memory in everyday digital artefacts, digital vs. physical preservation, preservation actions taken, techniques by medium, value and selection criteria, positive vs. negative memories, motivation to preserve, duration and permanence, effectiveness of current methods, physical memory access and frequency, digital memory access and frequency, lessons and reflections over time, and generational transfer.
+
+### What people told us
+
+**Remembering is involuntary and frequent.**
+> "Completely random. And quite often might I add, too often that it's annoying."
+
+**Memory is tied to identity.** Asked why he preserves anything at all:
+> "To keep identity, man. At least that's what I believe."
+
+Not everyone agrees. Another participant said the opposite — that preserving is for the moment, not the future:
+> "Nothing, because I am preserving it in the moment."
+
+**Looking back changes the memory.**
+> "It did teach me about how naive I was. Looking back on them, you see how innocent you are, you see how pretty all things were back then."
+
+**Physical keepsakes are kept but rarely opened.**
+> "I've got a box full of old photos and birthday cards from old friends, current friends too."
+
+and, on how often he looks:
+> "Not often… every six months or 12 months. Boredom. Literally just bored."
+
+**Digital memories are only sorted when forced.** One participant accesses old photos mainly when made to curate or delete for storage space.
+
+**Revisiting old chats is social, not sentimental.**
+> "Either to prove a point about something I said in the past, or something someone else has said in the past, or just to laugh at it."
 
 ### Six themes
 
@@ -20,25 +47,17 @@ What we have learned about our users and domain, and where it came from. Finding
 
 **Digital vs. physical asymmetry.** People hoard physical items because space feels endless, but delete digital memories constantly because storage runs out.
 
-**Deliberately unopened memories.** One participant keeps a video of her grandmother that she has never watched. Keeping something and wanting to revisit it are different needs.
+**Deliberately unopened memories.** Keeping something and wanting to revisit it are different needs. Boxes of photos sit unopened for a year at a time.
 
 **Contested inheritance.** Some want to pass down objects; others explicitly want to pass down values instead. There was no agreement.
 
-**Place-triggered recall.** Two participants independently described memories flooding back simply from visiting a childhood location.
+**Place-triggered recall.** Participants described memories resurfacing without intention on returning to a location.
 
-**Socially learned methods.** People pick up preservation techniques — such as drying flowers — from Instagram, not from family.
-
-**TO FILL:** a short quote for each theme, in the participant's own words. Quotes are the strongest evidence we can put in the final documentation.
-
-### Since the proposal
-
-**TO FILL:** any further interviews, surveys, observation or probes — method, participants, and what you found.
+**Socially learned methods.** People pick up preservation techniques from social media, not from family.
 
 ---
 
 ## Branches of nostalgia
-
-From the literature, four distinctions that frame the design space:
 
 | Distinction | Meaning |
 | --- | --- |
@@ -51,8 +70,6 @@ From the literature, four distinctions that frame the design space:
 
 ## Existing products
 
-The closest products already on the market:
-
 | Product | What it is |
 | --- | --- |
 | OpenItLater | Web-only, text messages that unlock on a set date |
@@ -61,7 +78,7 @@ The closest products already on the market:
 | PersonalCapsule | Private iPhone vault of letters, photos and voice notes to your future self |
 | Day One | Journalling app with shared journals, but always open — no sealing |
 
-**Common pattern:** a capsule is sealed until a date, but authored and opened by one person. None of them treat sealing or reopening as something a group does together, in the same place.
+**Common pattern:** a capsule is sealed until a date, but authored and opened by one person. None of them treat sealing or reopening as something a group does together, in the same place. A tester independently reached for the same comparison — "so like a more intentional Facebook or Snapchat Memories?" — which confirms the category people place us in, and the gap we are working in.
 
 ---
 
@@ -78,6 +95,6 @@ The closest products already on the market:
 
 **Collocated social interaction**
 - Olsson, T., Jarusriboonchai, P., Woźniak, P., Paasovaara, S., Väänänen, K., & Lucero, A. (2020). Technologies for enhancing collocated social interaction: Review of design solutions and approaches. *Computer Supported Cooperative Work (CSCW), 29*, 29–83. https://doi.org/10.1007/s10606-019-09345-0
-  - *Key point for us:* engaging people in a **collective activity** is more effective than simply **increasing awareness** of each other. This drove the reveal redesign.
+  - *Key point for us:* engaging people in a **collective activity** is more effective than simply **increasing awareness** of each other. This drove our reveal redesign.
 - Lundgren, S., Fischer, J. E., Reeves, S., & Torgersson, O. (2015). Designing mobile experiences for collocated interaction. *Proceedings of CSCW '15*, 496–507. https://doi.org/10.1145/2675133.2675171
-  - *Key point for us:* a framework of Social, Technological, Spatial and Temporal perspectives for designing face-to-face mobile group experiences.
+  - *Key point for us:* Social, Technological, Spatial and Temporal perspectives for designing face-to-face mobile group experiences.
