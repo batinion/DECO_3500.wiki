@@ -28,6 +28,8 @@ People preserve memories constantly, but almost always alone. Our interviews fou
 
 **Limitations.** The prototype runs on a local network and simulates the years of waiting. Two problems testers raised — keeping access over several years, and coordinating a reopening across time zones — are designed for but not built.
 
+We wrote a [tone and positioning note](https://github.com/batinion/DECO_3500/blob/main/design/tone_and_positioning.md) to keep the experience reading as a friends' activity rather than a classroom exercise.
+
 ## Who did what
 
 | Member | Contribution |
