@@ -1,12 +1,12 @@
 # Design Process Overview
  
-*Finalised and exported to PDF with the Ethical Considerations page for the Week 13 submission.*
+*Exported to PDF with the Ethical Considerations page for Week 13.*
  
 **Poster and promotional material:** [add link when ready]
  
 **Prototype:** [Launch Sequence source and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src)
  
-**To run it:** install Node.js 18 or newer, then in the `server` folder run `npm install` and `npm start`. Open the "Phones on same Wi-Fi" link it prints on every phone or laptop. There is no login: one person taps *Start a crew* and shares the code, link or QR, and everyone joins on their own device. To try it alone, tap "Add 2 simulated crewmates". Selfies and voice notes need the HTTPS link it also prints (accept the one-time browser warning).
+**To run it:** Install Node.js 18 or newer. In the `server` folder, run `npm install` then `npm start`. Open the second link it prints in a browser on every laptop taking part. No login: one person taps *Start a crew* and shares the code, link or QR, and everyone else joins. To try it alone, tap "Add 2 simulated crewmates". Selfies and voice notes need the HTTPS link it also prints (accept the warning).
  
 **Related:** [Ethical Considerations](Ethical-Considerations)
  
@@ -14,51 +14,43 @@
  
 ## Summary
  
-People preserve memories constantly, but almost always alone. Our interviews found that curation only happens when something forces it, that physical keepsakes are kept but rarely opened, and that remembering is tied to identity: *"To keep identity, man. At least that's what I believe."* Every comparable product on the market seals a capsule that one person writes and one person opens.
+People keep memories, but almost always alone. Our interviews found that people only sort through memories when something forces them to, that keepsakes are kept but rarely opened, and that remembering is tied to who we are: *"To keep identity, man. At least that's what I believe."* Every similar product we found seals a capsule that one person writes and one person opens.
  
-*Launch Sequence* makes remembering something a group does together. A crew of up to six writes short prompted memories about each other across a semester and seals them. Years later (simulated) the crew has to bring the memories back together: they fly one shared spaceship to rescue the scattered memories, then open the capsule together.
- 
-![The final flow: dropping a memory capsule onto the rocket](screenshots/full-game-flow/09-memory-capsules-board.jpg)
+*Launch Sequence* makes remembering something a group does together. A crew of up to six writes short memories about each other across a semester and seals them. Years later (pretend), the crew flies one shared spaceship to rescue the scattered memories, then opens the capsule together.
  
 ## Process
  
-**Domain to opportunity.** We chose nostalgia and reminiscence, then narrowed to the shared case after ten interviews across four interviewers and 14 defined areas of enquiry. Six themes came out, of which *recreative curation* and *deliberately unopened memories* shaped the design most directly: contribution is prompt-led and bounded rather than an upload feed, and the capsule stays sealed on purpose.
+**From domain to opportunity.** We chose nostalgia and reminiscence, then narrowed to the shared case after ten interviews by four interviewers, covering 14 areas of enquiry. Six themes came out. Two shaped the design most: *recreative curation* and *deliberately unopened memories*. So people add memories from prompts, not an open upload feed, and the capsule stays sealed on purpose.
  
-**First build.** A real-time multi-device prototype of the whole ritual (memory stars, sealing, launch, time jump, a colouring puzzle to unlock, reveal) with a shared Mission Control screen.
+**First build.** A real-time prototype of the whole ritual: memory stars, sealing, launch, time jump, a colouring puzzle to unlock, and a reveal. It had a shared Mission Control screen.
  
-**What testing broke.** Two tester groups walked through it on their own phones. The reveal was the strongest moment of the session. Four things failed: testers didn't realise the prompts were about their teammates; the host and Mission Control model read as leader-and-followers, which one tester said doesn't match adult friend groups; one-day capture felt like a classroom exercise rather than how group memories actually accumulate; and it wasn't clear why colouring a picture should unlock a memory. Our tutor separately found the reveal too passive.
+**What testing broke.** Two groups of testers tried it on laptops. The reveal was the best moment. Four things failed. Testers didn't realise the prompts were about their teammates. The host screen felt like leader-and-followers, which one tester said doesn't fit adult friend groups. Collecting everything in one day felt like a classroom exercise, not how group memories build up. And it wasn't clear why colouring a picture unlocks a memory. Our tutor also found the reveal too passive.
  
-**What we changed.** We turned the feedback into eleven owned tasks and rebuilt in parallel. The host screen was removed so everyone runs the same interface. Memory collection was stretched across a semester with week-tagged, course-specific prompts. Instructions became permanent on screen, a privacy card now shows what you sent and where it goes, and live notifications tell the crew when a memory lands. Capsules grew beyond text to photos, sketches, selfies and voice notes.
+**What we changed.** We turned the feedback into eleven tasks and rebuilt in parallel. We removed the host screen, so everyone uses the same screen. Memories are now collected across a semester, with prompts tied to each course week. A privacy card shows what you sent, and live notifications tell the crew when a memory lands. Memories can also be photos, sketches, selfies and voice notes.
  
-**Finding the right unlock.** The unlock was the hardest part to get right, so we tried several activities. One was a Guess Who reveal, with memories read out, the name blanked and the crew guessing together. Another was a rescue flight where each phone flew its own ship. A third was a colour-restore game, inspired by dialed.gg, where players saw a UQ illustration briefly and recreated its colours from memory, earning letters for a word puzzle. In a recorded test of the colour game, players enjoyed it and learned it by playing (*"Oh, I see. I understand it now"*). But letters were handed out unevenly (one player got none), the word puzzle needed explaining, and some players found memorising colours hard. We scrapped it.
+**Finding the right unlock.** This was the hardest part. We tried a Guess Who reveal (memories read out with the name blanked), a rescue flight where each player flew their own ship, and a colour game inspired by dialed.gg. In the colour game, players saw a UQ illustration briefly, then recreated its colours from memory to earn letters for a word puzzle. In a recorded test, players enjoyed it and learned it by playing (*"Oh, I see. I understand it now"*). But letters were uneven (one player got none), the word puzzle needed explaining, and remembering colours was hard for some. We scrapped it.
  
-The final unlock is a **shared spaceship**. The whole crew flies one ship, and its five controls (steering, throttle, altitude, memory pick-up and gun) are dealt out among the players. Nobody can fly it alone, so the crew has to talk and coordinate to dodge black holes and asteroids and save every scattered memory. Mistakes only add seconds, and anyone can skip. [Add the result of your latest test of the shared ship here.]
+Our final unlock is a **shared spaceship**. The whole crew flies one ship. Its five controls (steering, throttle, altitude, memory pick-up and gun) are shared out between the players. Nobody can fly it alone, so the crew must talk and work together to dodge black holes and asteroids and save every scattered memory. Mistakes only add seconds, and anyone can skip. [Add the result of your latest test of the shared ship here.]
  
-![The shared ship: five controls split across the crew](screenshots/full-game-flow/38-rescue-how-to-fly-and-controls.jpg)
+**The final experience.** After a short briefing clip, each person picks an astronaut and joins a crew. When everyone has added their memories and taps Ready, the crew launches and a time warp jumps three years ahead. Each crewmate presses "Summon the rocket", the hatch blows and the memories scatter. After the rescue, the capsule opens as swipeable memory cards, with emoji reactions that float up on everyone's screen.
  
-**The final experience.** After a short briefing clip, each person picks an astronaut and joins a crew. Over the semester they drop in memories. When everyone taps Ready, the crew boards and launches, and a time warp counts from day 1 to day 1,095. Each crewmate then presses "Summon the rocket", the cargo hatch blows and the memories scatter. After the rescue flight the capsule opens as a swipeable set of memory cards, with emoji reactions that float up on every crewmate's screen.
+**The theory behind it.** Olsson et al.'s (2020) review of technology for people in the same place finds that doing something together works better than just being made aware of each other. The shared ship is that kind of activity. We also used the course's time-space matrix. Adding memories happens at different times and places, which suits digital media (Hollan & Stornetta, 1992). Opening the capsule happens all at once, which is where the activity works. It also fits Grudin's (1994) point that group tools fail when one person does the work and others only gain: we have no host, and everyone has the same controls.
  
-![The opened capsule](screenshots/full-game-flow/44-capsule-open-first-memory.jpg)
+**A tension we kept.** Testers wanted collection across a whole year. We think constant uploading would compete with Instagram and Snapchat, and that short, prompted reflection makes this different. A semester of prompted memories is our middle path.
  
-**The theory behind it.** Olsson et al.'s (2020) review of collocated social interaction technologies finds that engaging people in a collective activity is more effective than simply increasing their awareness of one another. The static reveal was awareness; the shared ship is activity. We also used the course's time-space (groupware) matrix as our framework. Collecting is asynchronous and distributed, which suits digital media: anyone can add a memory at any time (Hollan & Stornetta, 1992). Opening is synchronous, with the whole crew at once, and that is where the activity does its work. It also fits Grudin's (1994) point that group tools fail when one person does the work and others only benefit. There is no host, and every member has the same controls.
+**Ethics.** The capsule holds real memories, faces and voices. We checked the risks with the Ethical Disclaimer canvas. [Ethical Considerations](Ethical-Considerations) shows what we have done, plan to do and are not doing.
  
-**A tension we kept rather than resolved.** Testers wanted continuous collection across a year. We hold that continuous uploading competes with Instagram and Snapchat, and that bounded, prompt-based reflection is what makes this different. Semester-long *prompted* collection is our middle path.
- 
-**Ethics.** Because the capsule holds real memories, faces and voices about real people, we assessed the risks with the Ethical Disclaimer canvas. [Ethical Considerations](Ethical-Considerations) sets out what we have done, what we plan to do before the tradeshow and what we are not doing.
- 
-**Limitations.** The prototype runs on a local network and simulates the years of waiting. Everything is stored on the laptop running the server. Two problems testers raised, keeping access over several years and coordinating a reopening across time zones, are designed for but not built. Our testing has been with small groups of classmates.
- 
-We wrote a [tone and positioning note](https://github.com/batinion/DECO_3500/blob/main/design/tone_and_positioning.md) to keep the experience reading as a friends' activity rather than a classroom exercise.
+**Limits.** The prototype runs on a local network and pretends the years pass. Everything is stored on the laptop running the server. Testers raised two problems we designed for but did not build: keeping access over years, and reopening across time zones. We have only tested with small groups.
  
 ## Who did what
  
 | Member | Contribution |
 | --- | --- |
 | Dev | Time-jump design: making the passing of years feel significant, and the opening sequence |
-| Vim | First prototype build in the repository, setup and flow, instruction rewrites, meeting records |
-| Shirish | Five interviews; the no-host semester-long rebuild: course prompts, crew characters, briefing clip, live feedback, timeline reveal |
-| Dattatray | Repository, project board and wiki; documentation throughout; repositioning the experience as a friends' activity |
-| Dong | Four interviews; Guess Who reveal with end-to-end tests; prototype screenshots and progress records | Refining WIKI for final submission, Finalise documentation for end report |
+| Vim | First prototype build, setup and flow, instruction rewrites, meeting records |
+| Shirish | Five interviews; the no-host semester-long rebuild: course prompts, characters, briefing clip, live feedback, timeline reveal |
+| Dattatray | Repository, project board and wiki; documentation throughout; making the experience feel like a friends' activity |
+| Dong | Four interviews; Guess Who reveal with end-to-end tests; prototype screenshots and progress records, Refining WIKI for final documentation |
  
 ## References
  
@@ -69,4 +61,4 @@ We wrote a [tone and positioning note](https://github.com/batinion/DECO_3500/blo
 - Olsson, T., et al. (2020). Technologies for enhancing collocated social interaction. *CSCW, 29*, 29-83. https://doi.org/10.1007/s10606-019-09345-0
 - Petrelli, D., & Whittaker, S. (2010). Family memories in the home. *Personal and Ubiquitous Computing, 14*(2), 153-169.
 - Wardell, V., & Palombo, D. J. (2024). Stability and malleability of emotional autobiographical memories. *Nature Reviews Psychology, 3*(6), 393-406.
-- dialed.gg. *Colour toon game.* Inspiration for the colour-restore activity we later scrapped.
+- dialed.gg. *Colour toon game.* Inspiration for the colour game we later scrapped.
