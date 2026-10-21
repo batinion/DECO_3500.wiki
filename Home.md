@@ -1,20 +1,24 @@
-# Launch Sequence — Team NO_PARKING(!)
+# SPACE-CAP — Team 12: No Parking
 
 **DECO3500 Social & Mobile Computing · The University of Queensland · Semester 2, 2026**
 
 **Domain:** Supporting relationships through nostalgia and reminiscence
 
-**Concept:** *Launch Sequence* is a group time-capsule ritual for a circle of friends at the end of something shared — a course, a season, a job. Each person uses their own phone to write short prompted memories **about the others**, and the crew's rocket fills as memories go in. There is no host and no leader. When everyone is ready the capsule seals and launches, time jumps forward, and the crew has to come back together to open it.
+**Who it's for:** Final-year friends: closest now, scattered soon.
+
+**Concept:** *Space-Cap* (called *Launch Sequence* in our code) is a group time capsule for a circle of friends at the end of something shared, such as a course, a season or a job. Each person uses their own laptop to write short prompted memories **about the others**, and the crew's rocket fills as memories go in. There is no host and no leader. When everyone is ready, the capsule seals and launches, and time jumps forward. Years later (pretend), the crew flies one shared spaceship together to rescue the scattered memories, then opens the capsule together.
+
+**Research in numbers:** 7 interviews · 10 participants in our thematic analysis · 3 rounds of user testing
 
 ## Start here
 
-| | |
-| --- | --- |
-| **Latest stand-up** | [[Week 9 Stand-up\|Week-9-Stand-up]] |
-| **Prototype** | [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src) · no login — one person starts a crew and shares the code, link or QR |
-| **Testing so far** | [[Prototypes and Evaluation\|Prototypes-and-Evaluation]] |
-| **Task tracking** | [GitHub Project board](https://github.com/batinion/DECO_3500/projects) |
-| **Poster & pitch** | *Added Week 12* |
+- **Poster:** [link to the poster]
+- **Prototype:** [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src). No login: one person starts a crew and shares the code, link or QR. Open it in a browser on a laptop.
+- **[[Design Process Overview|Design-Process-Overview]]:** the story of how we got here
+- **[[Ethical Considerations|Ethical-Considerations]]:** the risks and what we are doing about them
+- **[[Prototypes and Evaluation|Prototypes-and-Evaluation]]:** our three rounds of user testing
+- **Stand-up and meeting records:** [add link to your records page, including [[Week 9 Stand-up|Week-9-Stand-up]]]
+- **[GitHub Project board](https://github.com/batinion/DECO_3500/projects):** task tracking
 
 ## The team
 
@@ -28,5 +32,5 @@
 
 ## How this wiki is organised
 
-- **Process pages** are written up as we go — meetings, research, requirements, prototypes and testing.
-- **Final pages** — [[Ethical Considerations|Ethical-Considerations]] and [[Design Process Overview|Design-Process-Overview]] — are exported to PDF for the Week 13 submission.
+- **Process pages** are written up as we go: meetings, research, requirements, designs, prototypes and testing. [add links to your Research, Requirements and Designs pages]
+- **Final pages** ([[Ethical Considerations|Ethical-Considerations]] and [[Design Process Overview|Design-Process-Overview]]) are exported to PDF for the Week 13 submission.
