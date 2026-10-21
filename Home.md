@@ -17,7 +17,7 @@
 - **[[Design Process Overview|Design-Process-Overview]]:** the story of how we got here
 - **[[Ethical Considerations|Ethical-Considerations]]:** the risks and what we are doing about them
 - **[[Prototypes and Evaluation|Prototypes-and-Evaluation]]:** our three rounds of user testing
-- **Stand-up and meeting records:** [add link to your records page, including [[Week 9 Stand-up|Week-9-Stand-up]]]
+- **Stand-up and meeting records:** [link to our records page, including [[Week 9 Stand-up|Week-9-Stand-up]]]
 - **[GitHub Project board](https://github.com/batinion/DECO_3500/projects):** task tracking
 
 ## The team
