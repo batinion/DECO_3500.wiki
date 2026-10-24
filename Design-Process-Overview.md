@@ -2,7 +2,8 @@
  
 *Exported to PDF with the Ethical Considerations page for Week 13.*
  
-**Poster and promotional material:** [add link when ready]
+**Poster and promotional material:**
+**Poster:** [link to the poster](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
  
 **Prototype:** [Launch Sequence source and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src)
  
