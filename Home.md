@@ -1,4 +1,4 @@
-# SPACE-CAP — Team 12: No Parking
+# SPACE-CAP, Team 12: No Parking
 
 **DECO3500 Social & Mobile Computing · The University of Queensland · Semester 2, 2026**
 
@@ -12,12 +12,13 @@
 
 ## Start here
 
-- **Poster:** [link to the poster](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
-- **Prototype:** [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src). No login: one person starts a crew and shares the code, link or QR. Open it in a browser on a laptop.
+- **Poster:** [Team 12 poster (PDF)](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
+- **Promotional material:** [Promotional material (PDF)](https://github.com/batinion/DECO_3500/blob/main/design/Promotional-material.pdf)
+- **Prototype:** [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/final/src). No login: one person starts a crew and shares the code, link or QR. Open it in a browser on a laptop.
 - **[[Design Process Overview|Design-Process-Overview]]:** the story of how we got here
 - **[[Ethical Considerations|Ethical-Considerations]]:** the risks and what we are doing about them
 - **[[Prototypes and Evaluation|Prototypes-and-Evaluation]]:** our three rounds of user testing
-- **Stand-up and meeting records:** [link to our records page, including [[Week 9 Stand-up|Week-9-Stand-up]]]
+- **Stand-up and meeting records:** [[Team Meetings|Team-Meetings]], with the assessed [[Week 9 Stand-up|Week-9-Stand-up]] on its own page
 - **[GitHub Project board](https://github.com/batinion/DECO_3500/projects):** task tracking
 
 ## The team
@@ -32,5 +33,5 @@
 
 ## How this wiki is organised
 
-- **Process pages** are written up as we go: meetings, research, requirements, designs, prototypes and testing. [add links to your Research, Requirements and Designs pages]
+- **Process pages** are written up as we go: [[Research Findings|Research-Findings]], [[Requirements]], [[Prototypes and Evaluation|Prototypes-and-Evaluation]] and [[Team Meetings|Team-Meetings]]. Design work, the poster and screenshots are in the repository's [design folder](https://github.com/batinion/DECO_3500/tree/main/design).
 - **Final pages** ([[Ethical Considerations|Ethical-Considerations]] and [[Design Process Overview|Design-Process-Overview]]) are exported to PDF for the Week 13 submission.
