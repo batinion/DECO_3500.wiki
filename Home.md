@@ -23,13 +23,13 @@
 
 ## The team
 
-| Member | Role | Stretch duty |
-| --- | --- | --- |
-| Dev Kansana | Team lead · research & design coordination | Prototype build |
-| Vim Mahakumbura | Spokesperson · design lead | Presentation & slide design |
-| Shirish Kamble | Research lead | User testing coordination |
-| Dattatray Siraskar | Strategy & market fit | Documentation & GitHub management |
-| Dong Nguyen | Technical & data lead | Co-facilitates user research |
+| Member | What they did |
+| --- | --- |
+| Dev Kansana, team lead | Poster and promotional material; time-jump design and the opening sequence |
+| Vim Mahakumbura, spokesperson | Built the prototype, from the first version through to the final build; setup, flow and instructions; meeting records |
+| Shirish Kamble | Research lead: five interviews; the no-host, semester-long rebuild that became the base of the final build |
+| Dattatray Siraskar | Documentation, GitHub repository, project board and wiki; testing plan and evaluation |
+| Dong Nguyen | Four interviews; Guess Who reveal; contributions to the final build |
 
 ## How this wiki is organised
 

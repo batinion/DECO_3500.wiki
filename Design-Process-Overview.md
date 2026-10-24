@@ -68,11 +68,11 @@ Individual ships scored worse on comprehension than we expected (3.0 of 5): each
 
 | Member | Contribution |
 | --- | --- |
-| Dev | Time-jump design: making the passing of years feel significant, and the opening sequence |
-| Vim | First prototype build, two interviews, setup and flow, instruction rewrites, meeting records; final build and documentation merge |
-| Shirish | Five interviews; the no-host semester-long rebuild: course prompts, characters, briefing clip, live feedback, timeline reveal; poster and promotional material |
+| Dev | Poster and promotional material; time-jump design: making the passing of years feel significant, and the opening sequence |
+| Vim | Built the prototype, from the first version through to the final build and documentation merge; two interviews; setup and flow, instruction rewrites, meeting records |
+| Shirish | Five interviews; the no-host semester-long rebuild: course prompts, characters, briefing clip, live feedback, timeline reveal |
 | Dattatray | Repository, project board and wiki; documentation throughout; testing plan, feedback instrument and evaluation write-up; making the experience feel like a friends' activity |
-| Dong | Four interviews; Guess Who reveal with end-to-end tests; prototype screenshots and progress records |
+| Dong | Four interviews; Guess Who reveal with end-to-end tests; contributions to the final build; prototype screenshots and progress records |
 
 ## References
 
