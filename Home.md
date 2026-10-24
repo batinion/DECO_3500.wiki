@@ -12,7 +12,7 @@
 
 ## Start here
 
-- **Poster:** [link to the poster]
+- **Poster:** [link to the poster](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
 - **Prototype:** [Code and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src). No login: one person starts a crew and shares the code, link or QR. Open it in a browser on a laptop.
 - **[[Design Process Overview|Design-Process-Overview]]:** the story of how we got here
 - **[[Ethical Considerations|Ethical-Considerations]]:** the risks and what we are doing about them
