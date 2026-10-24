@@ -4,8 +4,7 @@
  
 
 **Poster:** [link](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
-**Promotional material:** [link]
-(https://github.com/batinion/DECO_3500/blob/main/design/Promotional-material.pdf)
+**Promotional material:** [link](https://github.com/batinion/DECO_3500/blob/main/design/Promotional-material.pdf)
  
 **Prototype:** [Launch Sequence source and run instructions](https://github.com/batinion/DECO_3500/tree/main/prototype/src)
  
