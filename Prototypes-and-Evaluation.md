@@ -137,15 +137,15 @@ Screenshots: [`prototype/versions/v2b-no-host-semester/screenshots/`](https://gi
 
 ---
 
-## Choosing an unlock: three candidates tested against each other
+## Choosing an unlock: three versions tested against each other
 
-Test 1 told us the colour-in puzzle had to go, but not what should replace it. Rather than argue it out, we built three candidates and tested them side by side.
+Test 1 told us the colour-in puzzle had to go, but not what should replace it. Guess Who (v2a) was one answer, and it ended up inside the reveal rather than as the unlock. For the unlock itself, rather than argue it out, we built three versions and tested them side by side in prototype test 2.
 
-| Candidate | What the crew does | Where it came from |
+| Version | What the crew does | Where it came from |
 | --- | --- | --- |
-| **Guess Who reveal** | Memories are read out with the name blanked, and the crew guesses together | v2a, response items 8 to 10 |
-| **Rescue flight, individual ships** | Each player flies their own ship and collects memories | Built after test 1 as a more active unlock |
 | **Colour restore** | Players see a UQ illustration briefly, then recreate its colours from memory to earn letters for a word puzzle | Inspired by dialed.gg |
+| **Rescue flight, individual ships** | Each player flies their own ship and collects memories | Built after test 1 as a more active unlock |
+| **Rescue flight, one shared ship** | The crew flies one ship, with its five controls split between them | The same flight, rebuilt so nobody can fly alone |
 
 The colour game is the clearest example of why we tested instead of deciding. It was enjoyable, and players learned it by playing: one said *"Oh, I see. I understand it now"* partway through a recorded session. But the letters it awarded were uneven, and one player earned none at all while others earned three. On the rating that matters most for this project, whether the crew had to work together, it scored lowest of the three. We scrapped it.
 
