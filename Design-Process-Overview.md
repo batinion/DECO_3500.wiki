@@ -17,7 +17,7 @@ People keep memories, but almost always alone, and every similar product seals a
 
 ## Process
 
-**Research.** The idea began with the time capsule in *MacGyver*. Literature showed that remembering serves social needs and identity (Bluck et al., 2005; Conway, 2005) and that digital mementos feel less significant than physical ones (Petrelli & Whittaker, 2010). Eleven interviews by three of us gave six themes; two shaped the design. People curate only when forced, and keeping a memory is not revisiting it. So memories come from prompts, not an open feed, and the capsule stays sealed on purpose.
+**Research.** The idea began with the time capsule in *MacGyver*. Literature showed that remembering serves social needs and identity (Bluck et al., 2005; Conway, 2005) and that digital mementos feel less significant than physical ones (Petrelli & Whittaker, 2010). Ten interviews by three of us gave six themes; two shaped the design. People curate only when forced, and keeping a memory is not revisiting it. So memories come from prompts, not an open feed, and the capsule stays sealed on purpose.
 
 **The lo-fi chit activity.** Our first test was on paper. Classmates wrote notes about each other on trait chits, then coloured a drawing together before the notes were handed over. They wrote freely and wanted to know who wrote what, which gave us memories about each other and guessing the author. The colouring confused them, and it failed again in our first build.
 
@@ -71,10 +71,10 @@ People keep memories, but almost always alone, and every similar product seals a
 | Member | Contribution |
 | --- | --- |
 | Dev | Poster and promotional material; time-jump design and opening sequence |
-| Vim | Built the prototype, first version to final build; documentation merge; two interviews; meeting records |
+| Vim | Built the prototype, first version to final build; documentation merge; three interviews; meeting records |
 | Shirish | Research lead: five interviews; the no-host, semester-long rebuild |
 | Dattatray | Repository and wiki; documentation; testing plan and evaluation |
-| Dong | Four interviews; Guess Who reveal; final build contributions |
+| Dong | Two interviews; Guess Who reveal; final build contributions |
 
 ## References
 

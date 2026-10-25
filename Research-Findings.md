@@ -6,7 +6,7 @@ What we have learned about our users and domain, and where it came from. Finding
 
 ## Primary research: 11 semi-structured interviews
 
-Three of us interviewed separately, which gave us a spread of ages and cultural backgrounds rather than one interviewer's network. Ten of the eleven interviews are in the thematic analysis below.
+Three of us interviewed separately, which gave us a spread of ages and cultural backgrounds rather than one interviewer's network. All ten interviews are in the thematic analysis below.
 
 | Interviewer | Participants |
 | --- | --- |

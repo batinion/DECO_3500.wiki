@@ -8,7 +8,7 @@
 
 **Concept:** *Space-Cap* (called *Launch Sequence* in our code) is a group time capsule for a circle of friends at the end of something shared, such as a course, a season or a job. Each person uses their own laptop to write short prompted memories **about the others**, and the crew's rocket fills as memories go in. There is no host and no leader. When everyone is ready, the capsule seals and launches, and time jumps forward. Years later (pretend), the crew flies one shared spaceship together to rescue the scattered memories, then opens the capsule together.
 
-**Research in numbers:** 11 interviews · 10 participants in our thematic analysis · 3 rounds of user testing
+**Research in numbers:** 10 interviews, all in our thematic analysis · 3 rounds of user testing
 
 ## Start here
 
@@ -26,10 +26,10 @@
 | Member | What they did |
 | --- | --- |
 | Dev Kansana, team lead | Poster and promotional material; time-jump design and the opening sequence |
-| Vim Mahakumbura, spokesperson | Built the prototype, from the first version through to the final build; setup, flow and instructions; meeting records |
+| Vim Mahakumbura, spokesperson | Built the prototype, from the first version through to the final build; setup, flow and instructions; three interviews; meeting records |
 | Shirish Kamble | Research lead: five interviews; the no-host, semester-long rebuild that became the base of the final build |
 | Dattatray Siraskar | Documentation, GitHub repository, issue backlog and wiki; testing plan and evaluation |
-| Dong Nguyen | Four interviews; Guess Who reveal; contributions to the final build |
+| Dong Nguyen | Two interviews; Guess Who reveal; contributions to the final build |
 
 ## How this wiki is organised
 

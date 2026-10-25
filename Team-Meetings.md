@@ -2,6 +2,8 @@
 
 Records of our team meetings and internal stand-ups. Meetings run on Microsoft Teams; since 20 September they are automatically recorded and transcribed, so transcripts back up these summaries.
 
+From October the team met in person, in studio and in working sessions, so there are no recordings for that month. The decisions made in those sessions (the unlock comparison, dropping the colour game, merging into one build) are recorded in the table below and in the repository's [decision records](https://github.com/batinion/DECO_3500/tree/main/docs/decisions).
+
 | Date | Length | Focus | Outcome |
 | --- | --- | --- | --- |
 | 13 Sep 2026 | 33 min | Prototype direction and division of work | Agreed the Launch Sequence flow of submission, sealing, time jump and reveal, and who would take which part |
