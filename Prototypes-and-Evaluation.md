@@ -1,8 +1,35 @@
 # Prototypes and Evaluation
 
-Every prototype we have built, what each tested, and what we learned. Newest last.
+Every prototype we have built, from the paper chit activity to the merged build, what each tested, and what we learned. Newest last.
 
 The product is now called *Space-Cap*. It was *Launch Sequence* for most of the semester and still is in the code, so earlier builds below keep that name.
+
+---
+
+## v0: Lo-fi chit activity (paper)
+
+Our first hands-on test, run on paper with classmates before any code was written. It tested whether people would write about each other, and whether a group activity could be the way to unlock what they wrote.
+
+1. Each person took paper chits labelled with a trait, such as *Critical*, *Fashionable* or *Creative*.
+2. On each chit they wrote a note about the group member they most associated with that trait.
+3. The group then coloured in a line drawing together, traced from a photo of their own water bottles.
+4. Only after the colouring were the notes handed over and read.
+
+![Lo-fi chit activity](https://raw.githubusercontent.com/batinion/DECO_3500/main/user-testing/multi-iteration-evidence/04-lofi-testing.png)
+*The trait chits (names blurred) and the colour-in drawing, from our Miro board.*
+
+### What worked
+
+- **People wrote openly about each other.** Writing about a person, rather than about yourself, was easy to start.
+- **The reveal was the fun part.** Everyone wanted to know what had been written about them, and who had written it.
+
+### What failed
+
+- **The colouring step.** Nobody could see why colouring a drawing should unlock the notes. It was a task in front of the memories, not part of them.
+
+### What it led to
+
+The chits became the fill-in-the-blank prompts about crewmates in v1, and the curiosity about authorship became the Guess Who reveal (v2a). We carried the colouring unlock into v1 anyway, and it failed again in prototype test 1. Full write-up: [user testing, Round 2](https://github.com/batinion/DECO_3500/blob/main/user-testing/README.md#round-2-lo-fi-chit-activity).
 
 ---
 
