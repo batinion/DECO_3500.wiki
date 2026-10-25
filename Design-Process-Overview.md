@@ -1,81 +1,86 @@
 # Design Process Overview
 
-**Poster:** [Team 12 poster (PDF)](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf)
+**Poster:** [Team 12 poster (PDF)](https://github.com/batinion/DECO_3500/blob/main/design/Team_12_Poster.pdf) · **Promotional material:** [PDF](https://github.com/batinion/DECO_3500/blob/main/design/Promotional-material.pdf)
 
-**Promotional material:** [Promotional material (PDF)](https://github.com/batinion/DECO_3500/blob/main/design/Promotional-material.pdf)
+**Prototype:** [Space-Cap, final build](https://github.com/batinion/DECO_3500/tree/main/prototype/final). No login: one person starts a crew and shares the code. Setup instructions: [prototype README](https://github.com/batinion/DECO_3500/blob/main/prototype/README.md).
 
-**Prototype:** [Space-Cap, final build](https://github.com/batinion/DECO_3500/tree/main/prototype/final/src). No login: one person starts a crew and shares the code. Run instructions are in the [prototype README](https://github.com/batinion/DECO_3500/blob/main/prototype/README.md).
-
-**Design Artifacts:** [Design Artifact README](https://github.com/batinion/DECO_3500/blob/main/design/design_artifacts/README.md)
-
-**Related:** [[Ethical Considerations|Ethical-Considerations]] · [[Prototypes and Evaluation|Prototypes-and-Evaluation]] · [[Requirements]]
+**Supporting material:** [[Ethical Considerations|Ethical-Considerations]] · [[Prototypes and Evaluation|Prototypes-and-Evaluation]] · [User testing](https://github.com/batinion/DECO_3500/tree/main/user-testing) · [Design artifacts](https://github.com/batinion/DECO_3500/blob/main/design/design_artifacts/README.md) · [Miro board](https://miro.com/app/board/uXjVJnJSoGU=/)
 
 ---
 
 ## Summary
 
-People keep memories, but almost always alone. Our interviews found that people only sort memories when something forces them to, and that keepsakes are kept but rarely opened. Remembering is tied to who we are: *"To keep identity, man. At least that's what I believe."* Every similar product seals a capsule that one person writes and one person opens.
-
-*Space-Cap*, called *Launch Sequence* in our code, makes remembering something a group does. A crew of up to six writes prompted memories about each other across a semester and seals them. Years later, in pretend, they fly one shared spaceship to rescue the scattered memories, then open the capsule together. Nobody can do either alone.
+People keep memories, but almost always alone, and every similar product seals a capsule that one person writes and one person opens. *Space-Cap* makes remembering something a group does. A crew of up to six writes prompted memories about each other across a semester and seals them in a rocket. Years later, in pretend, they summon it home, fly one shared ship to rescue the scattered memories, and open the capsule together. Nobody can do either alone.
 
 ![Crew on the launch pad](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/01-crew-pad.png)
-*No host: everyone joins one crew code, and the panel shows who is ready.*
+*No host: everyone joins one crew code.*
 
 ## Process
 
-**From domain to opportunity.** We chose nostalgia and reminiscence, then narrowed to the shared case after eleven interviews by three of us across 14 areas of enquiry. Of six themes, two shaped the design: *recreative curation*, since nobody decides what matters until forced, and *deliberately unopened memories*, since keeping and revisiting are different needs. So memories come from prompts rather than an open feed, and the capsule stays sealed on purpose.
+**Research.** The idea began with the time capsule in *MacGyver*. Literature showed that remembering serves social needs and identity (Bluck et al., 2005; Conway, 2005) and that digital mementos feel less significant than physical ones (Petrelli & Whittaker, 2010). Eleven interviews by three of us gave six themes; two shaped the design. People curate only when forced, and keeping a memory is not revisiting it. So memories come from prompts, not an open feed, and the capsule stays sealed on purpose.
 
-**First build, and what testing broke.** Our first real-time prototype ran the ritual on a shared Mission Control screen, with a colouring puzzle as the unlock. Two test groups found the reveal the best moment, but four things failed. Testers missed that the prompts were about each other. The host screen felt like leader and followers: *"group experiences are rarely leader-follower."* One-sitting collection felt like a classroom exercise. And colouring had nothing to do with the memories.
+**The lo-fi chit activity.** Our first test was on paper. Classmates wrote notes about each other on trait chits, then coloured a drawing together before the notes were handed over. They wrote freely and wanted to know who wrote what, which gave us memories about each other and guessing the author. The colouring confused them, and it failed again in our first build.
 
-**What we changed.** We turned the feedback into eleven owned tasks and rebuilt in parallel. The host screen went, so everyone uses their own device. Memories are collected across a semester from 33 course-week prompts, under a permanent banner: *"These are about your crewmates, not you."* They can be text, photos, sketches, selfies or voice notes.
+![Lo-fi chit activity](https://raw.githubusercontent.com/batinion/DECO_3500/main/user-testing/multi-iteration-evidence/04-lofi-testing.png)
+*Trait chits and the colour-in drawing.*
 
-![Collecting capsules across the semester](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/02-capsules.png)
-*Capsules fill across the semester, each tagged to a course week, without showing what is inside.*
+**First build.** Prototype v1 ran on a shared Mission Control screen. Testers missed that the prompts were about each other, felt the host screen made them followers (*"group experiences are rarely leader-follower"*), and found one-sitting collection felt like a classroom exercise. We removed the host, so everyone uses their own device, and spread collection across a semester with 33 course-week prompts. A full run then showed that years passing in space made no sense, so time now passes on Earth.
 
-**Finding the right unlock.** This was the hardest part, so we tested rather than argued. On 13 and 15 October, nine participants compared three unlocks against written pass criteria: a colour game, a rescue flight with one ship each, and the same flight with one shared ship.
+![Collecting capsules](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/02-capsules.png)
+*Capsules fill across the semester without showing what is inside.*
 
-The colour game was clear but not collaborative. Participants knew what to do (4.5 of 5) but not that they had to work together (3.0), our lowest co-operation score, and one player earned no letters while others earned three. We dropped it.
+**Finding the unlock.** Rather than argue, nine participants in three crews compared a colour game, one ship each, and one shared ship. The colour game was clear (mean 4.5 of 5) but least collaborative (3.0), so we dropped it. The shared ship matched it on clarity and led on working together (4.5), though three of its four ratings came from one crew. Players kept talking (*"who has the gun?"*), but one-word answers split between *"Cooperation"* and *"Fun but confusing"*: nobody realised the five controls were split.
 
-Individual ships felt like playing alone and scored lowest on comprehension (3.0). **One shared ship scored highest on both measures, 4.5 of 5.** Players kept talking (*"left, left, left"*, *"who has the gun?"*), and one-word answers split between *"Cooperation"* and *"Fun but confusing"*. That pair is the honest result: the mechanic produces the behaviour we wanted but does not explain itself. Nobody realised the five controls were split, so the fix is to show each control's holder on screen.
+![The rescue brief](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/04-rescue-brief.png)
+*The brief names the controls but not who holds each.*
 
-![The rescue mission brief](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/04-rescue-brief.png)
-*The brief names all five controls but not who holds each, the gap testers fell into.*
+**The full run.** The reveal held up: *"I learnt something about how my crewmates see me"* averaged 4.3. Our weakest result sits under our main claim: *"I would add something next week without a reminder"* had a median of 3. We kept the bounded design and accept that cost.
 
-**What the final round told us.** The reveal held up: those who wrote memories rated *"I learnt something about how my crewmates see me"* 4.3 of 5. Our weakest result sits under our main claim. *"If this crew were real, I would add something next week without a reminder"* scored 3.1, so unprompted contribution, which separates us from a feed, has least evidence. We kept the bounded design and accept that cost. Three required memory categories felt like too many, so they become optional. Anonymity was requested, but we record it as a tension because it removes accountability for unkind entries. With nine participants, results are directional.
+![The reveal](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/reveal-reactions.png)
+*Memories open one at a time; reactions appear on every screen.*
 
-![The capsule opens as a wall of memories](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/06-reveal-wall.png)
-*The capsule opens as a wall; tap a memory to guess who wrote it.*
+**The tradeshow.** The shared ship worked because we said aloud that the controls were split, so the briefing did what the interface cannot. Visitors also wrote beside the people they wrote about, so the reveal held no surprise. The design's value is in collecting apart and opening together.
 
-**Ethics.** The capsule holds real memories, faces and voices, about people who did not choose what was written. Using the Ethical Disclaimer canvas we mapped fourteen risks, from hurtful entries to data left on a laptop, and recorded what we did, still plan, and cannot control.
+| Stage | How | What we learnt |
+| --- | --- | --- |
+| Lo-fi chit activity | Paper chits, then group colouring | People write openly and want to know the author; colouring confuses |
+| Prototype test 1 | Two groups, Mission Control build | Prompts and theme worked; host screen, one sitting and colouring did not |
+| Narrative run | Full rebuilt flow | Time should pass on Earth, not in space |
+| Prompt activity | Prompts in text, voice and images | Prompts aid recall; let one memory name several people |
+| Test 2: unlocks | Nine participants, three crews | Shared ship most collaborative; controls not self-explaining |
+| Test 2: full flow | Six participants, start to finish | Reveal strong; unprompted contribution weak; glitches with five players |
+| Tradeshow | About fifteen visitors | Works when the split is explained aloud |
+
+**Theory.** On the time-space matrix, collecting is different-time, different-place, which suits digital media (Hollan & Stornetta, 1992); opening is same-time. Shared activity does more for people together than awareness alone (Olsson et al., 2020), so the unlock is a task, not a countdown. Groupware fails when one person works and others benefit (Grudin, 1994), so there is no host and every player holds a control.
+
+![Time-space matrix](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/space-time-matrix.png)
+*Opening sits in the same-time column.*
+
+![Groupware elements](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/groupware-lenses.png)
+*Groupware elements in the final build.*
+
+**Ethics.** The capsule holds memories about people who did not choose what was written. Our [[Ethical Considerations|Ethical-Considerations]] page maps fourteen risks; the privacy card is our main consent surface.
 
 ![The privacy card](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/03-privacy-card.png)
-*The privacy card shown after sealing, our main consent surface.*
+*The privacy card after each memory.*
 
-**The theory behind it.** Olsson et al. (2020) find shared activity does more for people in one room than mere awareness of each other, so the unlock is a shared task, not a countdown. On the time-space matrix, collecting is different-time, different-place, suiting digital media (Hollan and Stornetta, 1992); opening is same-time, same-place, where shared activity earns its keep. Groupware fails when one person works and others benefit (Grudin, 1994), so there is no host and every player holds a control.
-
-![Reactions during the reveal](https://raw.githubusercontent.com/batinion/DECO_3500/main/design/screenshots/reveal-reactions.png)
-*Reactions float up on every screen at once.*
-
-**Limits.** The prototype runs on a local network, pretends the years pass, and stores everything on one laptop. Keeping access across years and reopening across time zones are designed for but not built, and a crewmate who has died raises a memorialisation question we have not answered. We tested only with students, in small groups.
-
-**The tradeshow.** About fifteen classmates and staff from six teams used the stall, and the shared ship worked: visitors described classmates reliving a shared period. Two lessons only a public stall could teach. The controls worked because we said aloud they were split, so the briefing did what the interface cannot. And visitors wrote beside the people they wrote about; one simply asked his partner her favourite song, and the reveal held nothing for her. The design assumes collecting apart and opening together. Its value is in that gap.
+**Limits.** The years pass only in pretend. Reopening across time zones is designed but not built, and a crewmate who has died raises a question we have not answered. The largest limit is the future itself: a capsule sealed today must open in 2050 on technology the solution cannot anticipate. We tested only with students.
 
 ## Who did what
 
 | Member | Contribution |
 | --- | --- |
-| Dev | Poster and promotional material; time-jump design and the opening sequence |
-| Vim | Built the prototype, from first version to final build and documentation merge; two interviews; setup, flow, instructions and meeting records |
-| Shirish | Research lead: five interviews; the no-host, semester-long rebuild with course prompts, characters, briefing clip and timeline reveal |
-| Dattatray | Repository, project board and wiki; documentation; testing plan and evaluation |
-| Dong | Four interviews; Guess Who reveal with end-to-end tests; final build contributions; progress records |
+| Dev | Poster and promotional material; time-jump design and opening sequence |
+| Vim | Built the prototype, first version to final build; documentation merge; two interviews; meeting records |
+| Shirish | Research lead: five interviews; the no-host, semester-long rebuild |
+| Dattatray | Repository and wiki; documentation; testing plan and evaluation |
+| Dong | Four interviews; Guess Who reveal; final build contributions |
 
 ## References
 
+- Bluck, S., Alea, N., Habermas, T., & Rubin, D. C. (2005). A tale of three functions: The self-reported uses of autobiographical memory. *Social Cognition, 23*(1), 91-117. https://doi.org/10.1521/soco.23.1.91.59198
+- Conway, M. A. (2005). Memory and the self. *Journal of Memory and Language, 53*(4), 594-628. https://doi.org/10.1016/j.jml.2005.08.005
 - Grudin, J. (1994). Groupware and social dynamics: Eight challenges for developers. *Communications of the ACM, 37*(1), 92-105. https://doi.org/10.1145/175222.175230
-- Hollan, J., & Stornetta, S. (1992). Beyond being there. *Proc. CHI '92*, 119-125. https://doi.org/10.1145/142750.142769
-- Olsson, T., et al. (2020). Technologies for enhancing collocated social interaction. *CSCW, 29*, 29-83. https://doi.org/10.1007/s10606-019-09345-0
-- Bluck, S., Alea, N., Habermas, T., & Rubin, D. C. (2005). A tale of three functions. *Social Cognition, 23*(1), 91-117.
-- Conway, M. A. (2005). Memory and the self. *Journal of Memory and Language, 53*(4), 594-628.
-- Petrelli, D., & Whittaker, S. (2010). Family memories in the home. *Personal and Ubiquitous Computing, 14*(2), 153-169.
-- Wardell, V., & Palombo, D. J. (2024). Stability and malleability of emotional autobiographical memories. *Nature Reviews Psychology, 3*(6), 393-406.
+- Hollan, J., & Stornetta, S. (1992). Beyond being there. *Proceedings of CHI '92*, 119-125. https://doi.org/10.1145/142750.142769
+- Olsson, T., Jarusriboonchai, P., Woźniak, P., Paasovaara, S., Väänänen, K., & Lucero, A. (2020). Technologies for enhancing collocated social interaction: Review of design solutions and approaches. *Computer Supported Cooperative Work, 29*, 29-83. https://doi.org/10.1007/s10606-019-09345-0
+- Petrelli, D., & Whittaker, S. (2010). Family memories in the home: Contrasting physical and digital mementos. *Personal and Ubiquitous Computing, 14*(2), 153-169. https://doi.org/10.1007/s00779-009-0279-7

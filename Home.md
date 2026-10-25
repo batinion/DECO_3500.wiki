@@ -19,7 +19,6 @@
 - **[[Ethical Considerations|Ethical-Considerations]]:** the risks and what we are doing about them
 - **[[Prototypes and Evaluation|Prototypes-and-Evaluation]]:** our three rounds of user testing
 - **Stand-up and meeting records:** [[Team Meetings|Team-Meetings]], with the assessed [[Week 9 Stand-up|Week-9-Stand-up]] on its own page
-- **[GitHub Project board](https://github.com/batinion/DECO_3500/projects):** task tracking
 - **Miro:** [Link](https://miro.com/app/board/uXjVJnJSoGU=/?moveToWidget=3458764688038690076&cot=14)
 
 ## The team
@@ -29,7 +28,7 @@
 | Dev Kansana, team lead | Poster and promotional material; time-jump design and the opening sequence |
 | Vim Mahakumbura, spokesperson | Built the prototype, from the first version through to the final build; setup, flow and instructions; meeting records |
 | Shirish Kamble | Research lead: five interviews; the no-host, semester-long rebuild that became the base of the final build |
-| Dattatray Siraskar | Documentation, GitHub repository, project board and wiki; testing plan and evaluation |
+| Dattatray Siraskar | Documentation, GitHub repository, issue backlog and wiki; testing plan and evaluation |
 | Dong Nguyen | Four interviews; Guess Who reveal; contributions to the final build |
 
 ## How this wiki is organised

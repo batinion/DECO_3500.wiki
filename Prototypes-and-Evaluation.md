@@ -185,7 +185,7 @@ The round was designed around five assumptions, each with a pass or fail criteri
 | **A4** | The reveal is worth the wait |
 | **A5** | The social and mobile framing matters: reciprocity between crewmates, balanced contribution, and whether a personal phone beats one shared screen |
 
-Sessions ran in two formats so we did not have to hold one group for more than an hour. One group ran the full experience end to end. The second ran the activities only, with sample memories, so the unlock candidates could be compared without the story around them. Participants rated sixteen statements on a five-point scale on their own phones, gave one word for how each activity felt, and answered open debrief questions. A second person took observation notes in each session, since the facilitator cannot run the session and record at the same time.
+Sessions ran in two formats so we did not have to hold one group for more than an hour. Nine participants took part in three crews of three over two days (13 and 15 October). Two crews ran the full experience end to end. The third ran the activities only, with sample memories, so the unlock candidates could be compared without the story around them. Participants rated sixteen statements on a five-point scale on their own phones, gave one word for how each activity felt, and answered open debrief questions. A second person took observation notes in each session, since the facilitator cannot run the session and record at the same time.
 
 ### The unlock, compared
 
@@ -195,7 +195,7 @@ Sessions ran in two formats so we did not have to hold one group for more than a
 | Individual ships | 3 | 3.0 | 4.3 | Wholesome, Fun, "I love it, its fun" |
 | Colour restore | 2 | 4.5 | 3.0 | Nostalgic, "fun!" |
 
-The shared ship won on both measures, which decided the final design. Two results in this table are worth stating plainly rather than summarising away.
+Ratings are means out of 5, and each activity had only two to four raters. The shared ship led on working together and tied the colour game on knowing what to do. Three of its four ratings came from the activities-only crew, who played it cold; the one person who played it after the full story rated both statements 3. The talk during play, and the tradeshow, are what settled it. Two further results are worth stating plainly rather than summarising away.
 
 The colour game was the easiest to understand and the least collaborative. That combination is exactly what Olsson et al. (2020) would predict matters least for people in the same room, and it is why comprehension alone was never going to be our deciding measure.
 
@@ -203,25 +203,25 @@ Individual ships scored lowest on comprehension, not highest as we expected. Eac
 
 ### Assumptions, judged
 
-**A3, collaboration: met, for the shared ship only.** It scored 4.5 on both measures and produced the word "Cooperation" unprompted. It also produced "Fun but confusing" from the same activity, which is the honest version of this result. Participants did not realise the five controls were split between them. One who held only the gun kept looking for the other players to do the flying.
+**A3, collaboration: met, for the shared ship only.** It averaged 4.5 on both measures, with the caveat above, and produced the word "Cooperation" unprompted. It also produced "Fun but confusing" from the same activity, which is the honest version of this result. Participants did not realise the five controls were split between them. One who held only the gun kept looking for the other players to do the flying.
 
 **A4, the reveal: met on the measure that matters.** Among participants who wrote their own memories, "I learnt something about how my crewmates see me" scored 4.3, the highest result in the round. "Opening it was worth the wait" was softer at 3.3. The reveal has now been the strongest moment in both rounds of testing, on two different builds.
 
 **A2, prompt focus: improved, not solved.** "I knew straight away who the memories were meant to be about" scored 3.8 among those who wrote memories, against the banner and briefing clip we added after test 1. One participant still rated it 2, so the fix helped without finishing the job.
 
-**A1, unprompted contribution: not met.** "If this crew were real, I would add something next week without a reminder" scored 3.1, and "I wanted to add more memories than I had to" 3.2. This is the weakest result in the round and it sits underneath our main claim to difference from Instagram and Snapchat. We are reporting it rather than working around it.
+**A1, unprompted contribution: not met.** "If this crew were real, I would add something next week without a reminder" had a median of 3 (mean 3.2), and "I wanted to add more memories than I had to" averaged 3.3. This is the weakest result in the round and it sits underneath our main claim to difference from Instagram and Snapchat. We are reporting it rather than working around it.
 
-**A5, social and mobile framing: mixed.** "Having this on my own phone, rather than the group sharing one screen, made it better" scored 3.6, which supports the no-host decision. "Doing this on a phone felt natural rather than awkward" scored 2.7, the lowest figure in the entire dataset.
+**A5, social and mobile framing: mixed.** "Having this on my own phone, rather than the group sharing one screen, made it better" averaged 3.5 (median 4), which supports the no-host decision. "Doing this on a phone felt natural rather than awkward" scored 2.7, the lowest figure in the entire dataset.
 
 ### What the numbers can and cannot carry
 
-Nine participants across two sessions is directional, not conclusive, and three points of hygiene belong on the record.
+Nine participants across three sessions is directional, not conclusive, and three points of hygiene belong on the record.
 
 Participants in the activities-only session never wrote memories, so their answers to the writing questions are not applicable and were recorded as the lowest value. Those responses are excluded from A1 and A2 rather than averaged in, which would have dragged both down for no reason.
 
-One participant in that session gave the lowest rating to every statement, including statements that contradict each other. The figures above are reported excluding that response, and including it moves every average down by roughly 0.3 without changing which assumptions pass.
+One participant in that session rated the activity 5 of 5 but gave the lowest rating to every other statement, including statements that contradict each other. Because the writing, reveal and phone statements are reported only for the six people who ran the full experience, that response does not affect them.
 
-Participant identifiers were recorded inconsistently between the two sessions, so we cannot reliably tell whether anyone took part twice.
+Participant identifiers were recorded inconsistently between sessions, so we cannot reliably tell whether anyone took part twice.
 
 ### What participants told us
 

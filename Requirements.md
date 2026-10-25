@@ -50,7 +50,7 @@ Derived from our interviews, our prototype tests and the team's response plan. E
 
 Testers pushed for continuous collection over months. Our counter-position is that continuous uploading competes directly with Instagram and Snapchat, and that simple, prompt-based, bounded reflection is our differentiator. We took the middle path: prompted memories collected across a semester rather than a free upload feed.
 
-Prototype test 2 did not support it. "If this crew were real, I would add something next week without a reminder" scored 3.1 of 5, the weakest result in that round, and several participants asked to keep adding memories after launch rather than closing the capsule. We are keeping the bounded design and recording the cost, because one session cannot test a habit that is meant to form over a semester. Settling this needs a longer study with a real cohort.
+Prototype test 2 did not support it. "If this crew were real, I would add something next week without a reminder" had a median of 3 of 5 (mean 3.2), the weakest result in that round, and several participants asked to keep adding memories after launch rather than closing the capsule. We are keeping the bounded design and recording the cost, because one session cannot test a habit that is meant to form over a semester. Settling this needs a longer study with a real cohort.
 
 ---
 
@@ -60,7 +60,7 @@ Requirements were revisited after each round of evaluation. This is the position
 
 | Requirement | Status | On what evidence |
 | --- | --- | --- |
-| R1 no host | **Met** | "Having this on my own phone, rather than the group sharing one screen, made it better" scored 3.6 of 5. Mission Control is gone from the build |
+| R1 no host | **Met** | "Having this on my own phone, rather than the group sharing one screen, made it better" averaged 3.5 of 5 (median 4). Mission Control is gone from the build |
 | R2 everyone contributes | **Met, and contested** | The launch gate works, but participants said requiring all three memory categories asked too much. Recorded as risk U11 on the [[Ethical Considerations|Ethical-Considerations]] page |
 | R3 memories are about each other | **Met** | 3.8 of 5 in test 2 among those who wrote memories. At the tradeshow visitors wrote about each other without prompting, though some teams wrote about the team's shared experience rather than about individuals |
 | R4 live shared feedback | **Met in the build, untested** | Notifications and the sealed activity feed are built. No measure in test 2 isolates them |

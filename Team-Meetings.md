@@ -18,30 +18,6 @@ Records of our team meetings and internal stand-ups. Meetings run on Microsoft T
 | Split the rebuild into parallel branches, one per owner | Lets five people work at once; the branches were merged before the tradeshow |
 | Build three unlock candidates and test them against each other rather than choosing in discussion | We could not agree which unlock fitted, and the colour game, individual ships and Guess Who each had support |
 | Drop the colour restore game | It scored 3.0 of 5 on "we had to work together", the lowest of the three candidates, and awarded letters unevenly |
-| Make the unlock one shared ship with the controls split between the crew | It scored 4.5 of 5 on both comprehension and working together in prototype test 2 |
+| Make the unlock one shared ship with the controls split between the crew | In prototype test 2 it led on working together (4.5 of 5) and tied the colour game on comprehension; players talked throughout |
 | Fold the Guess Who reveal into the capsule wall instead of running it as a separate phase | Keeps the guessing mechanic without adding another stage to an already long flow |
 | Split prototype test 2 across two groups rather than one long session | Recruiting one group for 75 minutes was not realistic this close to the deadline |
-
-## Template for future meetings
-
-Create a page named `Meeting YYYY-MM-DD` and use:
-
-```markdown
-# Meeting YYYY-MM-DD
-
-**Present:** · **Length:**
-
-## Board review
-What's done, what's stuck, what moved.
-
-## Discussion
-What was actually argued, not just the topic.
-
-## Decisions
-| Decision | Why |
-| --- | --- |
-
-## Actions
-| Action | Owner | Due | Issue # |
-| --- | --- | --- | --- |
-```
