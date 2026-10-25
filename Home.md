@@ -20,6 +20,7 @@
 - **[[Prototypes and Evaluation|Prototypes-and-Evaluation]]:** our three rounds of user testing
 - **Stand-up and meeting records:** [[Team Meetings|Team-Meetings]], with the assessed [[Week 9 Stand-up|Week-9-Stand-up]] on its own page
 - **[GitHub Project board](https://github.com/batinion/DECO_3500/projects):** task tracking
+- **Tradeshow feedback:** [link](https://github.com/batinion/DECO_3500/blob/main/tradeshow-feedback/README.md)
 
 ## The team
 
