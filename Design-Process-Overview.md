@@ -6,6 +6,8 @@
 
 **Prototype:** [Space-Cap, final build](https://github.com/batinion/DECO_3500/tree/main/prototype/final/src). No login: one person starts a crew and shares the code. Run instructions are in the [prototype README](https://github.com/batinion/DECO_3500/blob/main/prototype/README.md).
 
+**Design Artifacts:** [Design Artifact README](https://github.com/batinion/DECO_3500/blob/main/design/design_artifacts/README.md)
+
 **Related:** [[Ethical Considerations|Ethical-Considerations]] · [[Prototypes and Evaluation|Prototypes-and-Evaluation]] · [[Requirements]]
 
 ---
